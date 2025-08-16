@@ -1,0 +1,103 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bilal | Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1>Bilal</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h2>Hi, I'm Bilal</h2>
+      <p>Web Developer Intern</p>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <img src="my pic.jpg" alt="Profile" />
+      <p>I’m a passionate Web Developer Intern skilled in HTML, CSS, and JavaScript. I love building creative, responsive websites with modern design trends. My focus is to write clean, scalable code and provide an excellent user experience.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-row">
+      <div class="skill-box">
+        <i class="fab fa-html5"></i>
+        <p>HTML5</p>
+      </div>
+      <div class="skill-box">
+        <i class="fab fa-css3-alt"></i>
+        <p>CSS3</p>
+      </div>
+      <div class="skill-box">
+        <i class="fab fa-js"></i>
+        <p>JavaScript</p>
+      </div>
+      <div class="skill-box">
+        <i class="fab fa-git-alt"></i>
+        <p>Git</p>
+      </div>
+      <div class="skill-box">
+        <i class="fab fa-react"></i>
+        <p>React</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="weather app.png" alt="Weather App">
+        <h3>Weather App</h3>
+        <p>Responsive weather app using JavaScript & API.</p>
+      </div>
+      <div class="project-card">
+        <img src="calculator.png" alt="Calculator">
+        <h3>Calculator</h3>
+        <p>Modern UI calculator with CSS transitions & JS.</p>
+      </div>
+      <div class="project-card">
+        <img src="e-commerce op.png" alt="E-commerce">
+        <h3>E-commerce</h3>
+        <p>A modern online store UI with cart, categories.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+      <p id="formMessage"></p>
+    </form>
+  </section>
+
+  <button id="scrollTop">↑</button>
+
+  <footer>
+    <p>&copy; 2025 Bilal. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
